@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed & Beautiful Pricing Card</title>
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-dark: #4f46e5;
+      --gray: #6b7280;
+      --light: #f3f4f6;
+      --border: #e5e7eb;
+      --success: #10b981;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .pricing-card {
+      width: 100%;
+      max-width: 380px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: all 0.4s ease;
+      text-align: center;
+      position: relative;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.18);
+    }
+
+    .popular-badge {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: #f59e0b;
+      color: white;
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: bold;
+      z-index: 10;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .header {
+      padding: 40px 30px 25px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+    }
+
+    .title {
+      font-size: 28px;
+      margin: 0 0 10px 0;
+      font-weight: 700;
+    }
+
+    .price {
+      font-size: 48px;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .price span {
+      font-size: 18px;
+      font-weight: normal;
+      opacity: 0.9;
+    }
+
+    .features {
+      list-style: none;
+      padding: 30px 40px;
+      margin: 0;
+      background: white;
+    }
+
+    .features li {
+      padding: 14px 0;
+      font-size: 16px;
+      color: #374151;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      padding-left: 35px;
+    }
+
+    .features li:last-child {
+      border-bottom: none;
+    }
+
+    .features li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 12px;
+      color: var(--success);
+      font-weight: bold;
+      font-size: 20px;
+      width: 24px;
+      height: 24px;
+      background: #ecfdf5;
+      border-radius: 50%;
+      line-height: 24px;
+    }
+
+    .btn {
+      display: block;
+      width: calc(100% - 60px);
+      margin: 0 auto 30px;
+      padding: 16px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 17px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 480px) {
+      .pricing-card { max-width: 340px; }
+      .header { padding: 35px 20px; }
+      .title { font-size: 24px; }
+      .price { font-size: 42px; }
+      .features { padding: 25px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pricing-card">
+    <div class="popular-badge">MOST POPULAR</div>
+    
+    <div class="header">
+      <h2 class="title">Basic Plan</h2>
+      <p class="price">$9.99 <span>/month</span></p>
+    </div>
+    
+    <ul class="features">
+      <li>1 GB Storage</li>
+      <li>Basic Support</li>
+      <li>All Core Features</li>
+      <li>Email Notifications</li>
+      <li>Mobile App Access</li>
+    </ul>
+    
+    <button class="btn">Start Free Trial</button>
+  </div>
+
+</body>
+</html>
